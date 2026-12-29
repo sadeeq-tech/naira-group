@@ -1,0 +1,1 @@
+{"name":"naira-group-functions","private":true,"main":"index.js","engines":{"node":"22"},"scripts":{"lint":"echo 'Add linting if desired'"},"dependencies":{"firebase-admin":"^13.0.0","firebase-functions":"^7.0.0"}}
